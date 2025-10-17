@@ -20,6 +20,9 @@ timeout /t 2 /nobreak > nul
 start "Edge Emulator" cmd /k "cd backend && python edge_emulator.py"
 timeout /t 3 /nobreak > nul
 
+start "Traffic Simulator" cmd /k "cd backend && python traffic_simulator.py"
+timeout /t 3 /nobreak > nul
+
 echo [2/4] Nuxt frontend baslatiliyor...
 start "Nuxt Dev Server" cmd /k "npm run dev"
 

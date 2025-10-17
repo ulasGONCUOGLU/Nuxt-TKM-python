@@ -3,9 +3,18 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   modules: ['@nuxtjs/supabase', '@nuxtjs/leaflet', '@pinia/nuxt'],
+  
   supabase: {
-    url: process.env.SUPABASE_URL,
-    key: process.env.SUPABASE_KEY,
     redirect: false,
+    redirectOptions: {
+      login: '/auth',
+      callback: '/confirm'
+    }
   },
+
+  runtimeConfig: {
+    public: {
+      backendUrl: process.env.BACKEND_URL || 'http://localhost:7000',
+    }
+  }
 })

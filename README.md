@@ -1,75 +1,12 @@
-# Nuxt Minimal Starter
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+backend içerisinde Python 3.12 venv kullanılıyor. Modülleri yüklemek için terminalde backend içinde altaki satırları çalıştırın:
 
-## Setup
+py -3.12 -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
 
-Make sure to install dependencies:
+bilgisayarınızda 3.12 sürümü mevcutsa bu size python 3.12 için yerel bir çalıştırma dosyası oluşturacak ve python dosyanızı 3.12 olarak çalıştırabilmenize olanak sağlıyacak.
 
-```bash
-# npm
-npm install
+Nuxt pojesi için npm i ile kurulumu yapın
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+start_all.bat dosyasını açarak projeyi çalıştırın. açılan terminalleri kapatmayın!
