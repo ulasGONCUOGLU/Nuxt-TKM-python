@@ -7,7 +7,7 @@
         <nav class="nav">
           <NuxtLink to="/">Ana Sayfa</NuxtLink>
           <NuxtLink to="/kavsaklar">Kavşaklar</NuxtLink>
-          <NuxtLink to="/yonetim">Yönetim</NuxtLink>
+          <!-- <NuxtLink to="/yonetim">Yönetim</NuxtLink> -->
         </nav>
       </div>
     </header>
